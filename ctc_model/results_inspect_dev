@@ -1,0 +1,73 @@
+device: cuda
+
+=== random sample ===
+/m/home/home5/57/amouril1/unix/project/feats/dev_864.pt  CER 0.54
+  REF: ĝi eztaz tri nolti usata em eŭrubu gaj murda amereko
+  HYP: ĝi li eztaz gri anholu pl kusatatimteurubu tri rga iligu
+/m/home/home5/57/amouril1/unix/project/feats/dev_394.pt  CER 0.26
+  REF: betru niramti mallefez seam arnilum
+  HYP: begtru niample nalllefez seam arnimumz
+/m/home/home5/57/amouril1/unix/project/feats/dev_776.pt  CER 0.12
+  REF: amma nazkiĝiz em namtofo
+  HYP: amme nazĝiĝiz em lamtofo
+/m/home/home5/57/amouril1/unix/project/feats/dev_911.pt  CER 0.39
+  REF: gion ŝi pofuz dire
+  HYP: gial ŝi poz ti
+/m/home/home5/57/amouril1/unix/project/feats/dev_430.pt  CER 0.12
+  REF: ni me vimiz amguraŭ direz vernando
+  HYP: ni me vimes amguraŭ direz bernamdo
+/m/home/home5/57/amouril1/unix/project/feats/dev_41.pt  CER 0.19
+  REF: li team gvidis moltajm gorzojn em ezzim gaj ĉergaŭaj urbuj
+  HYP: li team rekiz moltam gurzoj em azim gaj ĉirgaŭaj urbuj
+/m/home/home5/57/amouril1/unix/project/feats/dev_265.pt  CER 0.23
+  REF: betru gomterez irumie la libujm
+  HYP: pitru gol direz irumee la libujm
+/m/home/home5/57/amouril1/unix/project/feats/dev_988.pt  CER 0.28
+  REF: ĉo fe havaz gurgterelum por nalŝtobi la potilum
+  HYP: ĉo fi havaz ko tire lum por naŝtopre latotilum
+/m/home/home5/57/amouril1/unix/project/feats/dev_523.pt  CER 0.17
+  REF: me cirtaz kiam la mobto okazez
+  HYP: ecirdaz kiam la logto okazez
+/m/home/home5/57/amouril1/unix/project/feats/dev_497.pt  CER 0.28
+  REF: fe direz la raŭpo naleztene giu fe eztaz
+  HYP: li firiz araŭtonalzteme gio fe eztaz
+/m/home/home5/57/amouril1/unix/project/feats/dev_414.pt  CER 0.40
+  REF: hun nalezberaz dio apiraz
+  HYP: ho ma rizberaz di katiriz
+/m/home/home5/57/amouril1/unix/project/feats/dev_940.pt  CER 0.03
+  REF: egseztaz ankaŭ mutoj bre lia fefo em feemu gaj de lia edsemu gaj vamilio
+  HYP: egseztaz ankaŭ mutaj bre lia fevo em feemu gaj de lia edsemu gaj vamilio
+
+=== best ===
+/m/home/home5/57/amouril1/unix/project/feats/dev_179.pt  CER 0.00
+  REF: gion da hunuj teon da kuztoj
+  HYP: gion da hunuj teon da kuztoj
+/m/home/home5/57/amouril1/unix/project/feats/dev_257.pt  CER 0.00
+  REF: ĝi eztaz usata kiel biknemto por varpoj
+  HYP: ĝi eztaz usata kiel biknemto por varpoj
+/m/home/home5/57/amouril1/unix/project/feats/dev_319.pt  CER 0.00
+  REF: ni me dupaz bre teo
+  HYP: ni me dupaz bre teo
+/m/home/home5/57/amouril1/unix/project/feats/dev_327.pt  CER 0.00
+  REF: la donuj eztaz ion nalaltaj
+  HYP: la donuj eztaz ion nalaltaj
+/m/home/home5/57/amouril1/unix/project/feats/dev_435.pt  CER 0.00
+  REF: amguraŭ memiu efetez la zortom
+  HYP: amguraŭ memiu efetez la zortom
+
+=== worst ===
+/m/home/home5/57/amouril1/unix/project/feats/dev_485.pt  CER 0.67
+  REF: mi me plo
+  HYP: mina gru
+/m/home/home5/57/amouril1/unix/project/feats/dev_583.pt  CER 0.67
+  REF: eke
+  HYP: bake
+/m/home/home5/57/amouril1/unix/project/feats/dev_643.pt  CER 0.68
+  REF: do fe non konbrinaz
+  HYP: ba imo gobilu
+/m/home/home5/57/amouril1/unix/project/feats/dev_12.pt  CER 0.69
+  REF: urĝe peolukom
+  HYP: ot fi lukumu
+/m/home/home5/57/amouril1/unix/project/feats/dev_363.pt  CER 1.00
+  REF: aĉaz
+  HYP: beĝiz

@@ -1,0 +1,15 @@
+4-gram:
+file dev_chars.txt: 1000 sentences, 43674 words, 0 OOVs
+0 zeroprobs, logprob= -34341.7 ppl= 5.87109 ppl1= 6.11392
+5-gram:
+file dev_chars.txt: 1000 sentences, 43674 words, 0 OOVs
+0 zeroprobs, logprob= -31361.6 ppl= 5.03511 ppl1= 5.22496
+6-gram:
+file dev_chars.txt: 1000 sentences, 43674 words, 0 OOVs
+0 zeroprobs, logprob= -30814.6 ppl= 4.89514 ppl1= 5.07643
+7-gram:
+file dev_chars.txt: 1000 sentences, 43674 words, 0 OOVs
+0 zeroprobs, logprob= -31063.1 ppl= 4.95825 ppl1= 5.14338
+8-gram:
+file dev_chars.txt: 1000 sentences, 43674 words, 0 OOVs
+0 zeroprobs, logprob= -31392.4 ppl= 5.04313 ppl1= 5.23347

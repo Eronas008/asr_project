@@ -1,0 +1,9 @@
+feats/      
+data/        
+*.pt          
+__pycache__/
+*.arpa
+*.arpa.gz      
+
+!best.pt
+!best_sp_s1.pt

@@ -1,0 +1,23 @@
+device: cuda
+train frames 3735446 | dev frames 529462
+parameters: 7.384672 M
+epoch  1 | train loss 2.871 | dev frame acc 0.354 | 41s
+epoch  2 | train loss 2.117 | dev frame acc 0.364 | 42s
+epoch  3 | train loss 1.950 | dev frame acc 0.373 | 42s
+epoch  4 | train loss 1.811 | dev frame acc 0.388 | 43s
+epoch  5 | train loss 1.710 | dev frame acc 0.392 | 42s
+epoch  6 | train loss 1.639 | dev frame acc 0.402 | 43s
+epoch  7 | train loss 1.582 | dev frame acc 0.404 | 42s
+epoch  8 | train loss 1.534 | dev frame acc 0.407 | 43s
+epoch  9 | train loss 1.492 | dev frame acc 0.402 | 43s
+epoch 10 | train loss 1.453 | dev frame acc 0.410 | 43s
+epoch 11 | train loss 1.416 | dev frame acc 0.408 | 43s
+epoch 12 | train loss 1.380 | dev frame acc 0.409 | 43s
+epoch 13 | train loss 1.345 | dev frame acc 0.409 | 43s
+epoch 14 | train loss 1.312 | dev frame acc 0.410 | 43s
+epoch 15 | train loss 1.283 | dev frame acc 0.411 | 43s
+epoch 16 | train loss 1.256 | dev frame acc 0.412 | 43s
+epoch 17 | train loss 1.234 | dev frame acc 0.412 | 43s
+epoch 18 | train loss 1.218 | dev frame acc 0.413 | 43s
+epoch 19 | train loss 1.206 | dev frame acc 0.414 | 43s
+epoch 20 | train loss 1.202 | dev frame acc 0.413 | 43s
